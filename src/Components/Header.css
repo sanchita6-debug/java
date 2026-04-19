@@ -1,0 +1,30 @@
+.header {
+  margin-bottom: 20px;
+}
+
+.header__subtitle {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #00e5a0;
+  margin-bottom: 4px;
+}
+
+.header__title {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.header__title--accent {
+  color: #00e5a0;
+  text-shadow: 0 0 12px rgba(0, 229, 160, 0.45);
+}
+
+.header__hr {
+  border: none;
+  border-top: 1px solid #00e5a0;
+  margin-bottom: 20px;
+}

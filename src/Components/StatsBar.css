@@ -1,0 +1,27 @@
+.stats-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.stats-bar__card {
+  background: #0d1520;
+  border: 1px solid #1e2d3a;
+  border-radius: 4px;
+  padding: 14px 16px;
+}
+
+.stats-bar__label {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #4a5f70;
+  margin-bottom: 6px;
+}
+
+.stats-bar__value {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #00e5a0;
+}

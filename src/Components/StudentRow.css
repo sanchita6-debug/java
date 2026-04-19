@@ -1,0 +1,100 @@
+.student-row {
+  border-left: 3px solid #00e5a0;
+}
+
+.student-row td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #0d1829;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.student-row__name {
+  color: #c8d4e0;
+}
+
+.student-row__score--pass {
+  color: #ffc040;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.student-row__score--fail {
+  color: #ff5050;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.student-row__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  padding: 3px 10px;
+  border-radius: 2px;
+}
+
+.student-row__badge--pass {
+  background: rgba(0, 229, 160, 0.12);
+  color: #00e5a0;
+  border: 1px solid rgba(0, 229, 160, 0.3);
+}
+
+.student-row__badge--fail {
+  background: rgba(255, 80, 80, 0.12);
+  color: #ff5050;
+  border: 1px solid rgba(255, 80, 80, 0.3);
+}
+
+.student-row__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.student-row__dot--pass {
+  background: #00e5a0;
+}
+
+.student-row__dot--fail {
+  background: #ff5050;
+}
+
+.student-row__update {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.student-row__input {
+  width: 62px;
+  background: #060c14;
+  border: 1px solid #1e2d3a;
+  color: #c8d4e0;
+  font-family: "Share Tech Mono", monospace;
+  font-size: 12px;
+  padding: 5px 8px;
+  border-radius: 3px;
+  outline: none;
+}
+
+.student-row__input:focus {
+  border-color: #00e5a0;
+}
+
+.student-row__save-btn {
+  background: transparent;
+  border: 1px solid #1e2d3a;
+  color: #7a8a9a;
+  font-family: "Share Tech Mono", monospace;
+  font-size: 11px;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.student-row__save-btn:hover {
+  border-color: #00e5a0;
+  color: #00e5a0;
+}
